@@ -1,0 +1,28 @@
+venv/
+__pycache__/
+*.pyc
+.env
+data/raw/
+data/processed/
+data/interim/
+data/external/
+data/models/
+data/notebooks/
+data/references/
+data/reports/
+data/tests/
+data/visualizations/
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+overbase_venv/
+
+# Data files (real)
+outputs/*.csv
+
+# OS
+.DS_Store
